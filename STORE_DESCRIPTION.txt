@@ -1,0 +1,27 @@
+# Store Listing Details
+
+## Name
+Clean LinkedIn URLs
+
+## Short Description (Max 132 chars)
+Automatically removes tracking parameters from LinkedIn job URLs to keep bookmarks clean and links shareable.
+
+## Detailed Description
+Tired of bookmarking the same LinkedIn job twice because of different tracking IDs? "Clean LinkedIn URLs" is here to help!
+
+This lightweight extension automatically detects LinkedIn job pages and strips away the messy tracking parameters (like `trackingId`, `refId`, etc.), leaving you with a clean, canonical URL.
+
+**Key Features:**
+*   **Automatic Cleaning:** Instantly redirects to the clean URL version when you visit a LinkedIn job page.
+*   **Fix Duplicate Bookmarks:** Ensures you always bookmark the same URL for the same job, keeping your bookmarks organized.
+*   **Better Sharing:** Share clean, short links with friends and colleagues instead of long, cluttered tracking URLs.
+*   **Privacy Friendly:** Removes tracking identifiers from the URL.
+
+No configuration needed—just install and browse LinkedIn jobs as usual. The extension works entirely in the background.
+
+## Category
+Productivity / Search Tools
+
+## Privacy Practices
+*   **No data collection:** The extension does not transmit any data.
+*   **Local processing:** All URL cleaning happens locally in your browser.
